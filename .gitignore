@@ -1,0 +1,23 @@
+# Flutter
+build/
+.dart_tool/
+.pub/
+.idea/
+.packages
+flutter_*
+
+# Env
+.env
+.env.*
+*.env
+
+# Sensitive keys
+android/app/src/main/AndroidManifest.xml
+android/app/google-services.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

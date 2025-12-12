@@ -1,0 +1,101 @@
+{
+  "İstanbul": {
+    "Kadıköy": {"lat": 40.991, "lng": 29.025},
+    "Üsküdar": {"lat": 41.025, "lng": 29.033},
+    "Beşiktaş": {"lat": 41.045, "lng": 29.000},
+    "Bakırköy": {"lat": 40.981, "lng": 28.866},
+    "Şişli": {"lat": 41.060, "lng": 28.987},
+    "Esenler": {"lat": 41.043, "lng": 28.859},
+    "Ataşehir": {"lat": 40.992, "lng": 29.127},
+    "Sarıyer": {"lat": 41.170, "lng": 29.050}
+  },
+  "Ankara": {
+    "Çankaya": {"lat": 39.920, "lng": 32.855},
+    "Keçiören": {"lat": 39.975, "lng": 32.850},
+    "Yenimahalle": {"lat": 39.934, "lng": 32.750},
+    "Altındağ": {"lat": 39.950, "lng": 32.860},
+    "Mamak": {"lat": 39.920, "lng": 32.900},
+    "Etimesgut": {"lat": 39.950, "lng": 32.690},
+    "Sincan": {"lat": 39.960, "lng": 32.640},
+    "Pursaklar": {"lat": 40.031, "lng": 32.895}
+  },
+  "İzmir": {
+    "Konak": {"lat": 38.420, "lng": 27.128},
+    "Bornova": {"lat": 38.465, "lng": 27.230},
+    "Buca": {"lat": 38.365, "lng": 27.220},
+    "Karşıyaka": {"lat": 38.455, "lng": 27.110},
+    "Bayraklı": {"lat": 38.470, "lng": 27.140},
+    "Gaziemir": {"lat": 38.330, "lng": 27.130},
+    "Balçova": {"lat": 38.390, "lng": 27.070},
+    "Çiğli": {"lat": 38.500, "lng": 27.000}
+  },
+  "Antalya": {
+    "Muratpaşa": {"lat": 36.884, "lng": 30.705},
+    "Kepez": {"lat": 36.915, "lng": 30.680},
+    "Konyaaltı": {"lat": 36.857, "lng": 30.637},
+    "Aksu": {"lat": 36.910, "lng": 30.842},
+    "Manavgat": {"lat": 36.786, "lng": 31.443},
+    "Alanya": {"lat": 36.543, "lng": 32.005},
+    "Serik": {"lat": 36.936, "lng": 31.101},
+    "Kemer": {"lat": 36.601, "lng": 30.565}
+  },
+  "Konya": {
+    "Selçuklu": {"lat": 37.874, "lng": 32.491},
+    "Meram": {"lat": 37.871, "lng": 32.475},
+    "Karatay": {"lat": 37.870, "lng": 32.525},
+    "Ereğli": {"lat": 37.515, "lng": 34.050},
+    "Akşehir": {"lat": 38.355, "lng": 31.418},
+    "Beyşehir": {"lat": 37.679, "lng": 31.720},
+    "Çumra": {"lat": 37.572, "lng": 32.781},
+    "Cihanbeyli": {"lat": 38.659, "lng": 32.922}
+  },
+  "Afyonkarahisar": {
+    "Merkez": {"lat": 38.756, "lng": 30.538},
+    "Dinar": {"lat": 38.065, "lng": 30.164},
+    "Sandıklı": {"lat": 38.467, "lng": 30.271},
+    "Bolvadin": {"lat": 38.712, "lng": 31.048},
+    "Emirdağ": {"lat": 39.019, "lng": 31.155},
+    "Şuhut": {"lat": 38.530, "lng": 30.550},
+    "İscehisar": {"lat": 38.805, "lng": 30.755},
+    "Sinanpaşa": {"lat": 38.682, "lng": 30.395}
+  },
+  "Denizli": {
+    "Merkezefendi": {"lat": 37.776, "lng": 29.086},
+    "Pamukkale": {"lat": 37.914, "lng": 29.120},
+    "Çivril": {"lat": 38.296, "lng": 29.738},
+    "Sarayköy": {"lat": 37.900, "lng": 28.920},
+    "Tavas": {"lat": 37.573, "lng": 29.070},
+    "Acıpayam": {"lat": 37.426, "lng": 29.347},
+    "Honaz": {"lat": 37.768, "lng": 29.265},
+    "Buldan": {"lat": 38.043, "lng": 28.829}
+  },
+  "Çanakkale": {
+    "Merkez": {"lat": 40.145, "lng": 26.408},
+    "Biga": {"lat": 40.228, "lng": 27.239},
+    "Lapseki": {"lat": 40.344, "lng": 26.690},
+    "Gelibolu": {"lat": 40.410, "lng": 26.670},
+    "Ayvacık": {"lat": 39.605, "lng": 26.615},
+    "Ezine": {"lat": 39.786, "lng": 26.340},
+    "Bayramiç": {"lat": 39.808, "lng": 26.616},
+    "Yenice": {"lat": 39.933, "lng": 27.318}
+  },
+  "Bursa": {
+    "Osmangazi": {"lat": 40.182, "lng": 29.066},
+    "Yıldırım": {"lat": 40.195, "lng": 29.135},
+    "Nilüfer": {"lat": 40.232, "lng": 28.965},
+    "İnegöl": {"lat": 40.078, "lng": 29.514},
+    "Gemlik": {"lat": 40.429, "lng": 29.157},
+    "Karacabey": {"lat": 40.217, "lng": 28.361},
+    "Mudanya": {"lat": 40.376, "lng": 28.882}
+  },
+  "Trabzon": {
+    "Ortahisar": {"lat": 41.001, "lng": 39.717},
+    "Akçaabat": {"lat": 41.023, "lng": 39.572},
+    "Yomra": {"lat": 40.950, "lng": 39.867},
+    "Arsin": {"lat": 40.953, "lng": 39.915},
+    "Vakfıkebir": {"lat": 41.049, "lng": 39.273},
+    "Sürmene": {"lat": 40.912, "lng": 40.108},
+    "Of": {"lat": 40.944, "lng": 40.274},
+    "Beşikdüzü": {"lat": 41.054, "lng": 39.234}
+  }
+}
