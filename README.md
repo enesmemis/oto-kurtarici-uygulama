@@ -1,12 +1,29 @@
-🚗 Oto Kurtarıcı Yardım Uygulaması (Flutter)
+Bu uygulama tamamen gerçek bir ihtiyaçtan doğmuştur.
 
-Gerçek hayatta babam tarafından kullanılmak üzere geliştirilmiş, oto kurtarma hizmetleri için mesafe ve fiyat hesaplama yapan mobil uygulama.
+Geliştiricinin babası oto kurtarıcı olarak çalışmaktadır.
+Günlük işlerde mesafe ve fiyat hesaplamalarının elle yapılması zaman kaybına ve hatalara yol açtığı için, bu uygulama doğrudan sahada kullanılmak üzere geliştirilmiştir.
 
-Bu uygulama Flutter ile geliştirilmiş olup, kullanıcıdan alınan başlangıç ve varış noktalarına göre gerçek mesafe hesaplar ve km başı ücret ile otomatik fiyat çıkarır.
-Amaç: Oto kurtarıcıların işini hızlandırmak ve hatasız hesaplama sağlamak.
--------------------------------------------
-🚀 Özellikler
-
+Amaç:
+🚛 Oto kurtarıcı çağrılarında
+📍 Başlangıç ve varış noktalarına göre
+🧮 Hızlı, doğru ve otomatik hesaplama yaparak
+⏱️ Zaman kazanmak ve hataları sıfırlamak
+-------------------------------------
+Bu nedenle uygulama:
+Gerçek kullanıcı geri bildirimiyle
+Günlük kullanım senaryolarına göre
+Pratik ve sade bir arayüzle tasarlanmıştır.
+-------------------------------------------------
+👤 Gerçek Kullanım Senaryosu
+Uygulama aktif olarak kullanılmak üzere geliştirilmiştir
+Hedef kullanıcı: Oto kurtarıcı (saha çalışanı
+Karmaşık ayarlar yok, tek ekranda işlem
+Telefonda hızlı aç → hesapla → işe ekle → devam
+Bu yönüyle proje:
+❌ Demo amaçlı değil
+✅ Gerçek hayat uygulamasıdır
+--------------------------------------------
+Özellikler
 📍 İl / ilçe bazlı başlangıç ve varış seçimi
 🗺️ Google Maps API ile gerçek mesafe hesaplama
 💰 Km başı ücret girerek otomatik fiyat hesaplama
@@ -14,9 +31,8 @@ Amaç: Oto kurtarıcıların işini hızlandırmak ve hatasız hesaplama sağlam
 📋 Eklenen işleri listeleme
 🧭 Bottom Navigation ile sayfalar arası geçiş
 🎯 Gerçek kullanıcı senaryosuna uygun geliştirme
---------------------------------------------
+--------------------------------
 🛠️ Kullanılan Teknolojiler
-
 Flutter (Dart)
 Google Maps API
 JSON (şehir / ilçe verileri)
@@ -24,41 +40,13 @@ Material Design
 Stateful Widgets
 Navigator & BottomNavigationBar
 Git & GitHub
-----------------------------------------------
-📂 Proje Yapısı (Özet)
-lib/
-├── main.dart
-├── anasayfa.dart
-├── IslerimSayfa.dart
-├── ProfilSayfa.dart
-├── models/
-│   └── is_model.dart
-└── screens/
-    └── bottomnavscreen.dart
-assets/
-└── iller_ilceler.json
------------------------------------------
-🔒 Güvenlik Notu
-
-Google Maps API Key, güvenlik sebebiyle repository’den kaldırılmıştır
-(local.properties / .env üzerinden yönetilmesi önerilir)
-----------------------------------------
-🎯 Amaç
-
+----------------------------------
+🧠 Neden Önemli?
 Bu proje:
-Flutter öğrenme sürecinde gerçek bir problem çözmek
-Mobil uygulama geliştirme pratiği kazanmak
-CV ve portföy için somut bir proje üretmek amacıyla geliştirilmiştir.
------------------------------------------
-👨‍💻 Geliştirici
-
+Sadece “kod yazdım” değil
+Problem gördüm → çözüm ürettim yaklaşımıdır
+-----------------------------------
+Geliştirici
 Enes Memiş
 Bilgisayar Programcılığı Öğrencisi
 Flutter & Mobil Uygulama Geliştirme
-📌 GitHub: https://github.com/enesmemis
-
-----------------------------------------
-⭐ Not
-
-Bu proje aktif olarak geliştirilmeye açıktır.
-Yeni özellikler ve iyileştirmeler eklenebilir.
